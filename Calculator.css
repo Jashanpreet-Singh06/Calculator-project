@@ -1,0 +1,130 @@
+body {
+    background: #0f172a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: Arial;
+}
+
+.calculator {
+    backdrop-filter: blur(15px);
+    background: rgba(30, 41, 59, 0.6);
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 0 20px rgba(56, 189, 248, 0.2);
+}
+#display {
+    width: 100%;
+    height: 70px;
+    background: #020617;
+    color: #38bdf8;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    border: none;
+    text-align: right;
+    font-size: 22px;
+    padding-right: 10px;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 60px);
+    gap: 10px;
+}
+
+button {
+    background: rgba(56, 189, 248, 0.8);
+    border: none;
+    border-radius: 10px;
+    padding: 15px;
+    font-size: 16px;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #38bdf8;
+    transform: scale(1.05);
+}
+
+button:active {
+    transform: scale(0.95);
+}
+.zero {
+    grid-column: span 2;
+}
+h2 {
+    text-align: center;
+    color: #38bdf8;
+    margin-bottom: 10px;
+}
+.history {
+    margin-top: 20px;
+    background: #020617;
+    padding: 15px;
+    border-radius: 10px;
+    width: 250px;
+    color: #e2e8f0;
+}
+
+.history h3 {
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.history ul {
+    list-style: none;
+    max-height: 150px;
+    overflow-y: auto;
+}
+
+.history li {
+    padding: 5px;
+    border-bottom: 1px solid #1e293b;
+    font-size: 14px;
+}
+
+.clear-btn {
+    margin-top: 10px;
+    width: 100%;
+    padding: 8px;
+    background: #ef4444;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+}
+
+.clear-btn:hover {
+    background: #dc2626;
+}
+
+@media (max-width: 500px) {
+
+    .calculator {
+        width: 90%;
+        margin: auto;
+    }
+
+    .history {
+        width: 90%;
+        margin: 20px auto;
+    }
+
+    .buttons {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    button {
+        padding: 12px;
+        font-size: 14px;
+    }
+}
+.main-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px;
+    margin-top: 50px;
+}
