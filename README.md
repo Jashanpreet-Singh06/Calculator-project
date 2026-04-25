@@ -12,9 +12,6 @@ A modern calculator built using HTML, CSS, and JavaScript.
 ## 🌐 Live Demo
 https://your-username.github.io/calculator-project/
 
-## 📸 Preview
-![Calculator](preview.png)
-
 ## 🛠️ Tech Used
 - HTML
 - CSS
